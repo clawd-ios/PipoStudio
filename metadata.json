@@ -1,0 +1,8 @@
+{
+  "name": "Pipo",
+  "description": "Panel de administración inteligente para comercios locales impulsado por Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
